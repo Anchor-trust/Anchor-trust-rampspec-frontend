@@ -1,5 +1,5 @@
 {
-  "product": "rampspec-frontend",
+  "product": "Anchor-trust-rampspec-frontend",
   "version": "0.1.0",
   "backendApi": ["v1"],
   "contractRelease": ">=0.1.0 <1.0.0",
